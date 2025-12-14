@@ -1,0 +1,55 @@
+session_id,batch_id,batch_name,subject_id,subject_name,room_id,day,slot,faculty_id,faculty_name
+S1,1,BCA-A,1,Maths,102,Monday,10:00-11:00,1,Amit Sharma
+S2,1,BCA-A,1,Maths,102,Thursday,15:00-16:00,1,Amit Sharma
+S3,1,BCA-A,1,Maths,301,Friday,09:00-10:00,1,Amit Sharma
+S4,1,BCA-A,1,Maths,301,Tuesday,10:00-11:00,1,Amit Sharma
+S5,1,BCA-A,2,Physics,102,Monday,08:00-09:00,2,Priya Desai
+S6,1,BCA-A,2,Physics,102,Monday,11:00-12:00,2,Priya Desai
+S7,1,BCA-A,2,Physics,102,Wednesday,13:00-14:00,2,Priya Desai
+S8,1,BCA-A,2,Physics,102,Wednesday,11:00-12:00,2,Priya Desai
+S9,1,BCA-A,3,Data Structures,102,Thursday,11:00-12:00,4,Sneha Kulkarni
+S10,1,BCA-A,3,Data Structures,102,Monday,13:00-14:00,3,Rohan Verma
+S11,1,BCA-A,3,Data Structures,102,Wednesday,15:00-16:00,3,Rohan Verma
+S12,1,BCA-A,4,Operating Systems,102,Tuesday,09:00-10:00,3,Rohan Verma
+S13,1,BCA-A,4,Operating Systems,102,Friday,10:00-11:00,1,Amit Sharma
+S14,1,BCA-A,4,Operating Systems,102,Wednesday,14:00-15:00,1,Amit Sharma
+S15,1,BCA-A,5,Chemistry,102,Monday,15:00-16:00,4,Sneha Kulkarni
+S16,1,BCA-A,5,Chemistry,102,Friday,13:00-14:00,4,Sneha Kulkarni
+S17,1,BCA-A,5,Chemistry,102,Thursday,13:00-14:00,4,Sneha Kulkarni
+S18,1,BCA-A,5,Chemistry,102,Thursday,14:00-15:00,4,Sneha Kulkarni
+S19,2,BCA-B,1,Maths,102,Monday,09:00-10:00,1,Amit Sharma
+S20,2,BCA-B,1,Maths,301,Monday,11:00-12:00,1,Amit Sharma
+S21,2,BCA-B,1,Maths,102,Tuesday,14:00-15:00,1,Amit Sharma
+S22,2,BCA-B,1,Maths,102,Tuesday,13:00-14:00,1,Amit Sharma
+S23,2,BCA-B,2,Physics,102,Tuesday,11:00-12:00,2,Priya Desai
+S24,2,BCA-B,2,Physics,102,Monday,14:00-15:00,2,Priya Desai
+S25,2,BCA-B,2,Physics,102,Wednesday,10:00-11:00,2,Priya Desai
+S26,2,BCA-B,2,Physics,102,Thursday,10:00-11:00,2,Priya Desai
+S27,2,BCA-B,3,Data Structures,301,Friday,10:00-11:00,3,Rohan Verma
+S28,2,BCA-B,3,Data Structures,301,Friday,13:00-14:00,2,Priya Desai
+S29,2,BCA-B,3,Data Structures,102,Wednesday,09:00-10:00,3,Rohan Verma
+S30,2,BCA-B,4,Operating Systems,301,Monday,10:00-11:00,2,Priya Desai
+S31,2,BCA-B,4,Operating Systems,102,Thursday,08:00-09:00,2,Priya Desai
+S32,2,BCA-B,4,Operating Systems,102,Friday,14:00-15:00,3,Rohan Verma
+S33,2,BCA-B,5,Chemistry,102,Tuesday,15:00-16:00,4,Sneha Kulkarni
+S34,2,BCA-B,5,Chemistry,102,Tuesday,10:00-11:00,4,Sneha Kulkarni
+S35,2,BCA-B,5,Chemistry,102,Thursday,09:00-10:00,4,Sneha Kulkarni
+S36,2,BCA-B,5,Chemistry,102,Friday,08:00-09:00,4,Sneha Kulkarni
+S37,3,MCA-A,1,Maths,101,Friday,13:00-14:00,1,Amit Sharma
+S38,3,MCA-A,1,Maths,101,Monday,14:00-15:00,1,Amit Sharma
+S39,3,MCA-A,1,Maths,101,Monday,13:00-14:00,1,Amit Sharma
+S40,3,MCA-A,1,Maths,101,Friday,08:00-09:00,1,Amit Sharma
+S41,3,MCA-A,2,Physics,101,Thursday,09:00-10:00,2,Priya Desai
+S42,3,MCA-A,2,Physics,101,Wednesday,08:00-09:00,2,Priya Desai
+S43,3,MCA-A,2,Physics,101,Thursday,11:00-12:00,2,Priya Desai
+S44,3,MCA-A,2,Physics,101,Thursday,13:00-14:00,2,Priya Desai
+S45,3,MCA-A,3,Data Structures,101,Friday,10:00-11:00,4,Sneha Kulkarni
+S46,3,MCA-A,3,Data Structures,101,Friday,11:00-12:00,3,Rohan Verma
+S47,3,MCA-A,3,Data Structures,101,Friday,14:00-15:00,2,Priya Desai
+S48,3,MCA-A,4,Operating Systems,101,Monday,11:00-12:00,4,Sneha Kulkarni
+S49,3,MCA-A,4,Operating Systems,101,Monday,08:00-09:00,3,Rohan Verma
+S50,3,MCA-A,4,Operating Systems,102,Friday,15:00-16:00,1,Amit Sharma
+S51,3,MCA-A,5,Chemistry,101,Friday,09:00-10:00,4,Sneha Kulkarni
+S52,3,MCA-A,5,Chemistry,101,Tuesday,14:00-15:00,4,Sneha Kulkarni
+S53,3,MCA-A,5,Chemistry,101,Thursday,08:00-09:00,4,Sneha Kulkarni
+S54,3,MCA-A,5,Chemistry,101,Thursday,15:00-16:00,4,Sneha Kulkarni

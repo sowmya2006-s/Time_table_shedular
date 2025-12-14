@@ -1,0 +1,5 @@
+room_id,capacity,type
+101,40,Classroom
+102,60,Classroom
+201,30,Lab
+301,80,Seminar Hall

@@ -1,0 +1,16 @@
+session_id,batch_id,batch_name,subject_id,subject_name,room_id,day,slot,faculty_id,faculty_name
+S1,1,BCA-A,1,Maths,102,Wednesday,09:00-10:00,1,Amit Sharma
+S3,1,BCA-A,1,Maths,301,Wednesday,10:00-11:00,1,Amit Sharma
+S11,1,BCA-A,3,Data Structures,102,Wednesday,13:00-14:00,3,Rohan Verma
+S13,1,BCA-A,4,Operating Systems,102,Friday,09:00-10:00,1,Amit Sharma
+S15,1,BCA-A,5,Chemistry,301,Monday,14:00-15:00,4,Sneha Kulkarni
+S17,1,BCA-A,5,Chemistry,301,Monday,09:00-10:00,4,Sneha Kulkarni
+S21,2,BCA-B,1,Maths,102,Monday,10:00-11:00,1,Amit Sharma
+S22,2,BCA-B,1,Maths,102,Friday,09:00-10:00,1,Amit Sharma
+S23,2,BCA-B,2,Physics,301,Thursday,11:00-12:00,2,Priya Desai
+S25,2,BCA-B,2,Physics,301,Thursday,09:00-10:00,2,Priya Desai
+S33,2,BCA-B,5,Chemistry,102,Friday,13:00-14:00,4,Sneha Kulkarni
+S41,3,MCA-A,2,Physics,102,Friday,14:00-15:00,2,Priya Desai
+S45,3,MCA-A,3,Data Structures,102,Monday,15:00-16:00,3,Rohan Verma
+S51,3,MCA-A,5,Chemistry,101,Monday,10:00-11:00,4,Sneha Kulkarni
+S52,3,MCA-A,5,Chemistry,101,Tuesday,10:00-11:00,4,Sneha Kulkarni
